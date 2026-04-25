@@ -71,13 +71,13 @@ function ejercicio1() {
 }
 
 function imprimirCentenas() {
-    for (let i = 1200; i < 2400; i += 100) {
+    for (let i = 100; i <= 1000; i += 100) {
         console.log(i);
     }
 }
 
 function imprimirCentenasRegresivo() {
-    for (let i = 1700; i >= 800; i -= 100) {
+    for (let i = 1000; i >= 800; i -= 100) {
         console.log(i);
     }
 }
